@@ -7,7 +7,7 @@ public class DBConnection {
 
     private static final String URL = "jdbc:postgresql://localhost:5432/banking_db";
     private static final String USER = "postgres";
-    private static final String PASSWORD = "Shankar@17";
+    private static final String PASSWORD = System.getenv("DB_PASSWORD");
 
     public static Connection getConnection() {
         try {

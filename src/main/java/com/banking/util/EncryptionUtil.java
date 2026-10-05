@@ -6,7 +6,7 @@ import java.util.Base64;
 
 public class EncryptionUtil {
 
-    private static final String SECRET_KEY = "BankSecure123456";
+    private static final String SECRET_KEY = System.getenv("APP_SECRET_KEY");
     private static final String ALGORITHM = "AES";
 
     public static String encrypt(String data) {
